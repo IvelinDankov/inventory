@@ -1,0 +1,380 @@
+<!DOCTYPE html>
+<html lang="en">
+
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css" />
+
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap"
+      rel="stylesheet" />
+    <!-- Login google -->
+    <meta name="google-signin-scope" content="profile email" />
+    <meta name="google-signin-client_id" content="MY_CLIENT_ID_ON_GOOGLE_DEV.apps.googleusercontent.com" />
+    <script src="https://apis.google.com/js/api.js"></script>
+    <script src="https://apis.google.com/js/platform.js" async defer></script>
+    <title>My Title</title>
+  </head>
+
+  <body>
+    <div class="container">
+      <header class="header">
+        <img class="logo" src="./images/logo.svg" alt="logo" />
+
+        <form class="search">
+          <input type="text" class="search__input" name="" value="" placeholder="Product, supplier, order..." />
+          <button class="search__button">
+            <svg class="search__icon">
+              <use xlink:href="./images/sprite.svg#icon-magnifying-glass"></use>
+            </svg>
+          </button>
+        </form>
+
+        <nav class="user-nav">
+          <div class="user-nav__icon-box">
+            <svg class="user-nav__icon">
+              <use xlink:href="images/sprite.svg#icon-bell"></use>
+            </svg>
+          </div>
+          <div class="user-nav__user">
+            <img class="user-nav__user-photo" src="images/user-photo.jpg" alt="user photo" />
+            <span class="user-nav__user-name">Pescho</span>
+          </div>
+        </nav>
+      </header>
+      <div class="content">
+        <nav class="sidebar">
+          <ul class="side-nav">
+            <li class="side-nav__item">
+              <a href="" class="side-nav__link">
+                <svg class="side-nav__icon">
+                  <use xlink:href="images/sprite.svg#icon-home"></use>
+                </svg>
+                <span>Dashboard</span>
+              </a>
+            </li>
+            <li class="side-nav__item">
+              <a href="" class="side-nav__link">
+                <svg class="side-nav__icon">
+                  <use xlink:href="images/sprite.svg#icon-list"></use>
+                </svg>
+                <span>Inventory</span>
+              </a>
+            </li>
+            <li class="side-nav__item">
+              <a href="" class="side-nav__link">
+                <svg class="side-nav__icon">
+                  <use xlink:href="images/sprite.svg#icon-bar-graph"></use>
+                </svg>
+                <span>Reports</span>
+              </a>
+            </li>
+            <li class="side-nav__item">
+              <a href="" class="side-nav__link">
+                <svg class="side-nav__icon">
+                  <use xlink:href="images/sprite.svg#icon-user"></use>
+                </svg>
+                <span>Suppliers</span>
+              </a>
+            </li>
+            <li class="side-nav__item">
+              <a href="" class="side-nav__link">
+                <svg class="side-nav__icon">
+                  <use xlink:href="images/sprite.svg#icon-archive"></use>
+                </svg>
+                <span>Orders</span>
+              </a>
+            </li>
+            <li class="side-nav__item">
+              <a href="" class="side-nav__link">
+                <svg class="side-nav__icon">
+                  <use xlink:href="images/sprite.svg#icon-text-document-inverted"></use>
+                </svg>
+                <span>Manage Stroe</span>
+              </a>
+            </li>
+          </ul>
+
+          <ul class="side-nav">
+            <li class="side-nav__item">
+              <a href="" class="side-nav__link">
+                <svg class="side-nav__icon">
+                  <use xlink:href="images/sprite.svg#icon-cog"></use>
+                </svg>
+                <span>Settings</span>
+              </a>
+            </li>
+            <li class="side-nav__item">
+              <a href="" class="side-nav__link">
+                <svg class="side-nav__icon">
+                  <use xlink:href="images/sprite.svg#icon-log-out"></use>
+                </svg>
+                <span>Log Out</span>
+              </a>
+            </li>
+          </ul>
+        </nav>
+        <main class="main">
+          <div class="sales-overview">
+            <h2 class="content-title">Sales Overview</h2>
+            <div class="sales-overview__content">
+              <div class="sales-overview__box">
+                <svg class="sales-overview__icon">
+                  <use xlink:href="images/sprite.svg#icon-gauge"></use>
+                </svg>
+                <p class="sales-overview__info">
+                  <span class="sales-overview__number"> 325 </span>
+                  <span class="sales-overview__text"> Sales </span>
+                </p>
+              </div>
+              <div class="sales-overview__box">
+                <svg class="sales-overview__icon">
+                  <use xlink:href="images/sprite.svg#icon-area-graph"></use>
+                </svg>
+                <p class="sales-overview__info">
+                  <span class="sales-overview__number"> 1300 </span>
+                  <span class="sales-overview__text"> Revenue </span>
+                </p>
+              </div>
+              <div class="sales-overview__box">
+                <svg class="sales-overview__icon">
+                  <use xlink:href="images/sprite.svg#icon-bar-graph"></use>
+                </svg>
+                <p class="sales-overview__info">
+                  <span class="sales-overview__number"> 868 </span>
+                  <span class="sales-overview__text"> Profit </span>
+                </p>
+              </div>
+              <div class="sales-overview__box">
+                <svg class="sales-overview__icon">
+                  <use xlink:href="images/sprite.svg#icon-home"></use>
+                </svg>
+                <p class="sales-overview__info">
+                  <span class="sales-overview__number"> 1300 </span>
+                  <span class="sales-overview__text"> Cost </span>
+                </p>
+              </div>
+            </div>
+          </div>
+          <div class="inventory-summary">
+            <h2 class="content-title">Inventory Summary</h2>
+
+            <div class="inventory-summary__content">
+              <div class="inventory-summary__box">
+                <svg class="inventory-summary__icon">
+                  <use xlink:href="images/sprite.svg#icon-box"></use>
+                </svg>
+                <p class="inventory-summary__info">
+                  <span class="inventory-summary__number"> 868 </span>
+                  <span class="inventory-summary__text"> Quantity </span>
+                </p>
+              </div>
+              <div class="inventory-summary__box">
+                <svg class="inventory-summary__icon">
+                  <use xlink:href="images/sprite.svg#icon-location"></use>
+                </svg>
+                <p class="inventory-summary__info">
+                  <span class="inventory-summary__number"> 200 </span>
+                  <span class="inventory-summary__text"> To be received </span>
+                </p>
+              </div>
+            </div>
+
+          </div>
+          <div class="purchase">
+            <h2 class="content-title">Purchase Overview</h2>
+
+            <div class="purchase__content">
+              <div class="purchase__box">
+                <svg class="purchase__icon">
+                  <use xlink:href="images/sprite.svg#icon-shopping-bag"></use>
+                </svg>
+                <p class="purchase__info">
+                  <span class="purchase__number"> 325 </span>
+                  <span class="purchase__text"> Purchase </span>
+                </p>
+              </div>
+              <div class="purchase__box">
+                <svg class="purchase__icon">
+                  <use xlink:href="images/sprite.svg#icon-home"></use>
+                </svg>
+                <p class="purchase__info">
+                  <span class="purchase__number"> 1300 </span>
+                  <span class="purchase__text"> Cost </span>
+                </p>
+              </div>
+              <div class="purchase__box">
+                <svg class="purchase__icon">
+                  <use xlink:href="images/sprite.svg#icon-remove-user"></use>
+                </svg>
+                <p class="purchase__info">
+                  <span class="purchase__number"> 868 </span>
+                  <span class="purchase__text"> Cancel </span>
+                </p>
+              </div>
+              <div class="purchase__box">
+                <svg class="purchase__icon">
+                  <use xlink:href="images/sprite.svg#icon-bar-graph"></use>
+                </svg>
+                <p class="purchase__info">
+                  <span class="purchase__number"> 17432 </span>
+                  <span class="purchase__text"> Return </span>
+                </p>
+              </div>
+            </div>
+          </div>
+          <div class="product">
+            <h2 class="content-title">Product Summary</h2>
+            <div class="product__content">
+              <div class="product__box">
+                <svg class="product__icon">
+                  <use xlink:href="images/sprite.svg#icon-user"></use>
+                </svg>
+                <p class="product__info">
+                  <span class="product__number"> 31 </span>
+                  <span class="product__text"> Nr. Supplieers </span>
+                </p>
+              </div>
+              <div class="product__box">
+                <svg class="product__icon">
+                  <use xlink:href="images/sprite.svg#icon-text-document-inverted"></use>
+                </svg>
+                <p class="product__info">
+                  <span class="product__number"> 21 </span>
+                  <span class="product__text"> Nr. of Categories </span>
+                </p>
+              </div>
+            </div>
+          </div>
+          <div class="sales-and-purchase">
+            <h2 class="content-title">Sales & Purchase</h2>
+            <!-- CHART -->
+            <div class="chart">
+              ...
+              <div class="bar" style="height: 40%"><span>40%</span></div>
+              <div class="bar" style="height: 80%"><span>80%</span></div>
+              <div class="bar" style="height: 30%"><span>30%</span></div>
+              ..
+            </div>
+
+
+
+          </div>
+          <div class="order">
+            <h2 class="content-title">Order Summary</h2>
+            <div class="chart-title">Order Summary</div>
+            <svg viewBox="0 0 600 300">
+              <!-- Axes -->
+              <line x1="50" y1="20" x2="50" y2="250" stroke="#ccc" />
+              <line x1="50" y1="250" x2="550" y2="250" stroke="#ccc" />
+
+              <!-- Y-axis labels -->
+              <text x="10" y="250" class="label">0</text>
+              <text x="10" y="200" class="label">1000</text>
+              <text x="10" y="150" class="label">2000</text>
+              <text x="10" y="100" class="label">3000</text>
+              <text x="10" y="50" class="label">4000</text>
+
+              <!-- X-axis labels -->
+              <text x="90" y="270" class="label">Jan</text>
+              <text x="170" y="270" class="label">Feb</text>
+              <text x="250" y="270" class="label">Mar</text>
+              <text x="330" y="270" class="label">Apr</text>
+              <text x="410" y="270" class="label">May</text>
+
+              <!-- Ordered line -->
+              <polyline class="line-ordered" points="90,80 170,200 250,130 330,180 410,160" />
+              <!-- Delivered line -->
+              <polyline class="line-delivered" points="90,70 170,150 250,100 330,140 410,120" />
+
+              <!-- Dots for Ordered -->
+              <circle cx="90" cy="80" r="4" class="dot" stroke="#a0522d" />
+              <circle cx="170" cy="200" r="4" class="dot" stroke="#a0522d" />
+              <circle cx="250" cy="130" r="4" class="dot" stroke="#a0522d" />
+              <circle cx="330" cy="180" r="4" class="dot" stroke="#a0522d" />
+              <circle cx="410" cy="160" r="4" class="dot" stroke="#a0522d" />
+
+              <!-- Dots for Delivered -->
+              <circle cx="90" cy="70" r="4" class="dot" stroke="#87ceeb" />
+              <circle cx="170" cy="150" r="4" class="dot" stroke="#87ceeb" />
+              <circle cx="250" cy="100" r="4" class="dot" stroke="#87ceeb" />
+              <circle cx="330" cy="140" r="4" class="dot" stroke="#87ceeb" />
+              <circle cx="410" cy="120" r="4" class="dot" stroke="#87ceeb" />
+            </svg>
+          </div>
+          <div class="top-selling">
+            <h2 class="content-title">Top Selling Stock</h2>
+
+            <table class="table">
+              <thead class="top-head">
+                <tr>
+                  <td>
+                    name
+                  </td>
+                  <td>
+                    sold quantity
+                  </td>
+                  <td>
+                    Remaining quantity
+                  </td>
+                  <td>
+                    Price
+                  </td>
+                </tr>
+              </thead>
+              <tbody class="top-body">
+                <tr>
+                  <td>
+                    Surf Exel
+                  </td>
+                  <td>
+                    30
+                  </td>
+                  <td>12</td>
+                  <td>100</td>
+                </tr>
+                <tr>
+                  <td>
+                    Surf Exel
+                  </td>
+                  <td>
+                    30
+                  </td>
+                  <td>12</td>
+                  <td>100</td>
+                </tr>
+                <tr>
+                  <td>
+                    Surf Exel
+                  </td>
+                  <td>
+                    30
+                  </td>
+                  <td>12</td>
+                  <td>100</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <div class="low-quantity">
+            <h2 class="content-title">Low Quantity Stock</h2>
+            <div class="low-quantity__box">
+              <div class="low-quantity__item">
+                <img src="img" alt="">
+                <p class="low-quantity__text">
+                  <span>text</span>
+                  <span>text 2</span>
+                </p>
+                <p class="image-quantity__bar">
+                  <span>low</span>
+                </p>
+              </div>
+            </div>
+          </div>
+        </main>
+      </div>
+    </div>
+  </body>
+
+</html>

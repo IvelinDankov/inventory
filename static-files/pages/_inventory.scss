@@ -1,0 +1,101 @@
+.overall-inventory {
+  &__title {
+    margin-bottom: 2rem;
+  }
+
+  &__content {
+    margin-bottom: 3rem;
+
+    display: flex;
+    justify-content: space-between;
+  }
+  &__box {
+    padding-right: 3rem;
+    &:not(:last-child) {
+      border-right: 0.5px solid var(--gray-400);
+    }
+    &:nth-child(1) .overall-inventory__heading {
+      color: var(--primary-600);
+    }
+    &:nth-child(2) .overall-inventory__heading {
+      color: var(--color-total-products);
+    }
+    &:nth-child(3) .overall-inventory__heading {
+      color: var(--color-total-returned);
+    }
+    &:nth-child(4) .overall-inventory__heading {
+      color: var(--color-total-outofstock);
+    }
+  }
+
+  &__heading {
+    margin-bottom: 1rem;
+  }
+
+  &__small {
+    display: grid;
+    justify-items: center;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 0.8rem;
+
+    & > *:nth-child(3) {
+      grid-column: 2/3;
+      grid-row: 1/2;
+    }
+  }
+
+  &__number {
+    font-weight: 500;
+    color: var(--color-heading);
+  }
+
+  &__span {
+  }
+
+  &__products {
+  }
+
+  &__header {
+    display: flex;
+    justify-content: space-between;
+  }
+
+  &__menu {
+    align-self: center;
+
+    display: flex;
+    gap: 0.75rem;
+    justify-content: flex-end;
+  }
+
+  &__btn,
+  &__select {
+    padding: 1rem 1.6rem;
+    cursor: pointer;
+    border: none;
+    border-radius: 4px;
+  }
+
+  &__btn:first-child {
+    background-color: var(--color-primary-cta);
+    color: var(--color-white);
+  }
+
+  &__table {
+    margin-top: 2.4rem;
+    width: 100%;
+    border-collapse: collapse;
+
+    thead {
+      width: 100%;
+    }
+
+    thead tr td,
+    tbody tr td {
+      margin: 0;
+      padding: 0;
+      border-bottom: 1px solid var(--gray-300);
+      padding: 8px;
+    }
+  }
+}

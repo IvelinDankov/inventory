@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css" />
+
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap"
+      rel="stylesheet" />
+    <!-- Login google -->
+    <meta name="google-signin-scope" content="profile email" />
+    <meta name="google-signin-client_id" content="MY_CLIENT_ID_ON_GOOGLE_DEV.apps.googleusercontent.com" />
+    <script src="https://apis.google.com/js/api.js"></script>
+    <script src="https://apis.google.com/js/platform.js" async defer></script>
+    <title>My Title</title>
+  </head>
+
+  <body>
+
+    <!--  main content -->
+
+    <div class="form-card">
+      <h2 class="form-card__heading">New Supplier</h2>
+
+      <!-- Profile Image Upload -->
+      <div class="image-upload">
+        <div class="image-placeholder">
+          <span>👤</span>
+        </div>
+        <p>Drag image here<br><a href="#">Browse image</a></p>
+      </div>
+
+      <!-- Form Fields -->
+      <form>
+        <label>Supplier Name</label>
+        <input type="text" placeholder="Enter supplier name">
+
+        <label>Product</label>
+        <input type="text" placeholder="Enter product">
+
+        <label>Category</label>
+        <select>
+          <option>Select product category</option>
+        </select>
+
+        <label>Buying Price</label>
+        <input type="text" placeholder="Enter buying price">
+
+        <label>Contact Number</label>
+        <input type="text" placeholder="Enter supplier contact number">
+
+        <label>Type</label>
+        <div class="type-buttons">
+          <button type="button" class="inactive">Not taking return</button>
+          <button type="button" class="active">Taking return</button>
+        </div>
+
+        <!-- Footer Buttons -->
+        <div class="form-footer">
+          <button type="button" class="discard">Discard</button>
+          <button type="submit" class="submit">Add Supplier</button>
+        </div>
+      </form>
+    </div>
+
+  </body>
+
+
+</html>

@@ -1,0 +1,75 @@
+/* PURCHASE */
+
+.purchase {
+  &__content {
+    display: flex;
+    justify-content: space-between;
+  }
+
+  &__box {
+    width: 100%;
+    padding: 0rem 2rem;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 1rem;
+  }
+  &__box:nth-child(1) > &__icon {
+    background-color: #e8f1fd;
+    fill: #629ff4;
+  }
+  &__box:nth-child(2) > &__icon {
+    background-color: rgba(128, 122, 243, 0.1);
+    fill: #817af3;
+  }
+  &__box:nth-child(3) > &__icon {
+    background-color: rgba(219, 163, 98, 0.2);
+    fill: #dba362;
+  }
+  &__box:nth-child(4) > &__icon {
+    background-color: rgba(88, 211, 100, 0.2);
+    fill: #58d365;
+  }
+
+  &__box:not(:last-child) {
+    border-right: 1px solid var(--gray-100);
+  }
+
+  &__info {
+    width: 100%;
+    font-size: 1.2rem;
+
+    display: flex;
+    justify-content: space-between;
+  }
+
+  &__number {
+    color: var(--gray-600);
+    font-weight: 600;
+  }
+  &__icon {
+    width: 3.75rem;
+    height: 3.75rem;
+    padding: 5px;
+  }
+}
+
+.purchase {
+  &__box:nth-child(1) > &__icon {
+    background-color: #e5f6fd;
+    fill: #009ed8;
+  }
+  &__box:nth-child(2) > &__icon {
+    background-color: rgba(88, 211, 100, 0.2);
+    fill: #58d365;
+  }
+  &__box:nth-child(3) > &__icon {
+    background-color: rgba(128, 122, 243, 0.1);
+    fill: #817af3;
+  }
+  &__box:nth-child(4) > &__icon {
+    background-color: rgba(219, 163, 98, 0.2);
+    fill: #dba362;
+  }
+}

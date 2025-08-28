@@ -1,0 +1,16 @@
+/* TABLE */
+.table {
+  width: 100%;
+
+  tr {
+    text-transform: capitalize;
+    border-collapse: collapse;
+  }
+
+  tr td {
+    font-size: 1.4rem;
+
+    color: var(--gray-600);
+    border-collapse: collapse;
+  }
+}

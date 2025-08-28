@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="en">
+
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css" />
+
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap"
+      rel="stylesheet" />
+    <!-- Login google -->
+    <meta name="google-signin-scope" content="profile email" />
+    <meta name="google-signin-client_id" content="MY_CLIENT_ID_ON_GOOGLE_DEV.apps.googleusercontent.com" />
+    <script src="https://apis.google.com/js/api.js"></script>
+    <script src="https://apis.google.com/js/platform.js" async defer></script>
+    <title>My Title</title>
+  </head>
+
+  <body>
+    <div class="container">
+      <header class="header">
+        <img class="logo" src="./images/logo.svg" alt="logo" />
+
+        <form class="search">
+          <input type="text" class="search__input" name="" value="" placeholder="Product, supplier, order..." />
+          <button class="search__button">
+            <svg class="search__icon">
+              <use xlink:href="./images/sprite.svg#icon-magnifying-glass"></use>
+            </svg>
+          </button>
+        </form>
+
+        <nav class="user-nav">
+          <div class="user-nav__icon-box">
+            <svg class="user-nav__icon">
+              <use xlink:href="images/sprite.svg#icon-bell"></use>
+            </svg>
+          </div>
+          <div class="user-nav__user">
+            <img class="user-nav__user-photo" src="images/user-photo.jpg" alt="user photo" />
+            <span class="user-nav__user-name">Pescho</span>
+          </div>
+        </nav>
+      </header>
+      <div class="content">
+        <nav class="sidebar">
+          <ul class="side-nav">
+            <li class="side-nav__item">
+              <a href="" class="side-nav__link">
+                <svg class="side-nav__icon">
+                  <use xlink:href="images/sprite.svg#icon-home"></use>
+                </svg>
+                <span>Dashboard</span>
+              </a>
+            </li>
+            <li class="side-nav__item">
+              <a href="" class="side-nav__link">
+                <svg class="side-nav__icon">
+                  <use xlink:href="images/sprite.svg#icon-list"></use>
+                </svg>
+                <span>Inventory</span>
+              </a>
+            </li>
+            <li class="side-nav__item">
+              <a href="" class="side-nav__link">
+                <svg class="side-nav__icon">
+                  <use xlink:href="images/sprite.svg#icon-bar-graph"></use>
+                </svg>
+                <span>Reports</span>
+              </a>
+            </li>
+            <li class="side-nav__item">
+              <a href="" class="side-nav__link">
+                <svg class="side-nav__icon">
+                  <use xlink:href="images/sprite.svg#icon-user"></use>
+                </svg>
+                <span>Suppliers</span>
+              </a>
+            </li>
+            <li class="side-nav__item">
+              <a href="" class="side-nav__link">
+                <svg class="side-nav__icon">
+                  <use xlink:href="images/sprite.svg#icon-archive"></use>
+                </svg>
+                <span>Orders</span>
+              </a>
+            </li>
+            <li class="side-nav__item">
+              <a href="" class="side-nav__link">
+                <svg class="side-nav__icon">
+                  <use xlink:href="images/sprite.svg#icon-text-document-inverted"></use>
+                </svg>
+                <span>Manage Stroe</span>
+              </a>
+            </li>
+          </ul>
+
+          <ul class="side-nav">
+            <li class="side-nav__item">
+              <a href="" class="side-nav__link">
+                <svg class="side-nav__icon">
+                  <use xlink:href="images/sprite.svg#icon-cog"></use>
+                </svg>
+                <span>Settings</span>
+              </a>
+            </li>
+            <li class="side-nav__item">
+              <a href="" class="side-nav__link">
+                <svg class="side-nav__icon">
+                  <use xlink:href="images/sprite.svg#icon-log-out"></use>
+                </svg>
+                <span>Log Out</span>
+              </a>
+            </li>
+          </ul>
+        </nav>
+        <main class="main">
+          <!--  main content -->
+
+          <div class="product-info">
+            <header class="product-info__header">
+              <h2 class="product-info__title">Maggi</h2>
+              <div class="product-info__cta">
+                <button class="product-info__edit-btn">Edit</button>
+                <button class="product-info__download-btn">Download</button>
+              </div>
+            </header>
+
+            <nav class="product-info__nav">
+              <ul class="product-info__list">
+                <li class="product-info__item">
+                  <a href="#" class="product-info__link">Overview</a>
+                </li>
+                <li class="product-info__item">
+                  <a href="#" class="product-info__link">Purchase</a>
+                </li>
+                <li class="product-info__item">
+                  <a href="#" class="product-info__link">Adjustments</a>
+                </li>
+                <li class="product-info__item">
+                  <a href="#" class="product-info__link">History</a>
+                </li>
+
+              </ul>
+            </nav>
+
+
+
+            <div class="product-info__main-container">
+              <div class="product-info__content-box">
+                <div class="product-info__items">
+                  <h3 class="product-info__sub-title">Primary Details</h3>
+                  <div class="product-info__primary-details">
+                    <p class="product-info__name">Product name</p>
+                    <p class="product-info__name"> Maggi </p>
+                    <p class="product-info__product-id"> 456567 </p>
+                    <p class="product-info__product-category">Product Category</p>
+                    <p class="product-info__category">Instant food</p>
+                    <p class="product-info__Expiry-Date">Expiry Date</p>
+                    <p class="product-info__Date"> 12/4/23 </p>
+                    <p class="product-info__value"> Threshold Value </p>
+                    <p class="product-threshold-value"> 12</p>
+
+                  </div>
+                </div>
+                <div class="product-info__items">
+                  <h3 class="product-info__sub-title">Supplier Details</h3>
+                  <div class="product-info__suplier-details">
+                    <p class="product-info__subplier-name">Supplier name</p>
+                    <p class="product-info__subplier-name-value">Ronald Martin</p>
+                    <p class="product-info__subplier-contact">Contact Number</p>
+                    <p class="product-info__subplier-name-value">98788986757</p>
+
+                  </div>
+                </div>
+                <div class="product-info__items">
+                  <h3 class="product-info__sub-title">Stock Locations</h3>
+                  <div class="product-info__locations">
+                    <p class="product-info__store-name-header">Store name</p>
+                    <p class="product-info__store-name-header">Stock in Hand</p>
+                    <p class="product-info__store-name">Sulut Branch</p>
+                    <p class="product-info__store-qty">15</p>
+                    <p class="product-info__store-name">Singanallur Branch</p>
+                    <p class="product-info__store-qty">30</p>
+
+                  </div>
+                </div>
+              </div>
+              <aside class="product-info__aside">
+                <!-- FIXME: Add a prodcut image herre -->
+                <img class="product-info__image" src="/images/products/magi-product.png" alt="Magi Image product">
+
+                <div class="product-info__aside-info-wrapper">
+                  <div class="product-info__aside-group">
+                    <p class="product-info__aside-name">Open Stock</p>
+                    <span>40</span>
+                  </div>
+                  <div class="product-info__aside-group">
+                    <p class="product-info__aside-name">Remainig Stock</p>
+                    <span>34</span>
+                  </div>
+                  <div class="product-info__aside-group">
+                    <p class="product-info__aside-name">On the way</p>
+                    <span>15</span>
+                  </div>
+                  <div class="product-info__aside-group">
+                    <p class="product-info__aside-name">Threshold value</p>
+                    <span>12</span>
+                  </div>
+                </div>
+              </aside>
+            </div>
+
+
+          </div>
+        </main>
+      </div>
+    </div>
+  </body>
+
+</html>

@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="en">
+
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css" />
+
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap"
+      rel="stylesheet" />
+    <!-- Login google -->
+    <meta name="google-signin-scope" content="profile email" />
+    <meta name="google-signin-client_id" content="MY_CLIENT_ID_ON_GOOGLE_DEV.apps.googleusercontent.com" />
+    <script src="https://apis.google.com/js/api.js"></script>
+    <script src="https://apis.google.com/js/platform.js" async defer></script>
+    <title>My Title</title>
+  </head>
+
+  <body>
+    <div class="container">
+      <header class="header">
+        <img class="logo" src="./images/logo.svg" alt="logo" />
+
+        <form class="search">
+          <input type="text" class="search__input" name="" value="" placeholder="Product, supplier, order..." />
+          <button class="search__button">
+            <svg class="search__icon">
+              <use xlink:href="./images/sprite.svg#icon-magnifying-glass"></use>
+            </svg>
+          </button>
+        </form>
+
+        <nav class="user-nav">
+          <div class="user-nav__icon-box">
+            <svg class="user-nav__icon">
+              <use xlink:href="images/sprite.svg#icon-bell"></use>
+            </svg>
+          </div>
+          <div class="user-nav__user">
+            <img class="user-nav__user-photo" src="images/user-photo.jpg" alt="user photo" />
+            <span class="user-nav__user-name">Pescho</span>
+          </div>
+        </nav>
+      </header>
+      <div class="content">
+        <nav class="sidebar">
+          <ul class="side-nav">
+            <li class="side-nav__item">
+              <a href="" class="side-nav__link">
+                <svg class="side-nav__icon">
+                  <use xlink:href="images/sprite.svg#icon-home"></use>
+                </svg>
+                <span>Dashboard</span>
+              </a>
+            </li>
+            <li class="side-nav__item">
+              <a href="" class="side-nav__link">
+                <svg class="side-nav__icon">
+                  <use xlink:href="images/sprite.svg#icon-list"></use>
+                </svg>
+                <span>Inventory</span>
+              </a>
+            </li>
+            <li class="side-nav__item">
+              <a href="" class="side-nav__link">
+                <svg class="side-nav__icon">
+                  <use xlink:href="images/sprite.svg#icon-bar-graph"></use>
+                </svg>
+                <span>Reports</span>
+              </a>
+            </li>
+            <li class="side-nav__item">
+              <a href="" class="side-nav__link">
+                <svg class="side-nav__icon">
+                  <use xlink:href="images/sprite.svg#icon-user"></use>
+                </svg>
+                <span>Suppliers</span>
+              </a>
+            </li>
+            <li class="side-nav__item">
+              <a href="" class="side-nav__link">
+                <svg class="side-nav__icon">
+                  <use xlink:href="images/sprite.svg#icon-archive"></use>
+                </svg>
+                <span>Orders</span>
+              </a>
+            </li>
+            <li class="side-nav__item">
+              <a href="" class="side-nav__link">
+                <svg class="side-nav__icon">
+                  <use xlink:href="images/sprite.svg#icon-text-document-inverted"></use>
+                </svg>
+                <span>Manage Stroe</span>
+              </a>
+            </li>
+          </ul>
+
+          <ul class="side-nav">
+            <li class="side-nav__item">
+              <a href="" class="side-nav__link">
+                <svg class="side-nav__icon">
+                  <use xlink:href="images/sprite.svg#icon-cog"></use>
+                </svg>
+                <span>Settings</span>
+              </a>
+            </li>
+            <li class="side-nav__item">
+              <a href="" class="side-nav__link">
+                <svg class="side-nav__icon">
+                  <use xlink:href="images/sprite.svg#icon-log-out"></use>
+                </svg>
+                <span>Log Out</span>
+              </a>
+            </li>
+          </ul>
+        </nav>
+        <main class="main">
+          <!--  main content -->
+
+          <div class="main-layout">
+            <div class="overview-container">
+              <h2 class="reports__title">
+                Overview
+              </h2>
+              <div class="reports__overview-box">
+                <div class="reports__overview-row">
+                  <div class="reports__overview-info">
+                    <p>21,190</p>
+                    <span>Total Profit</span>
+                  </div>
+                  <div class="reports__overview-info">
+                    <p>18,300</p>
+                    <span>Revenue</span>
+                  </div>
+                  <div class="reports__overview-info">
+                    <p>17,432</p>
+                    <span>Sales</span>
+                  </div>
+                </div>
+                <div class="reports__overview-row">
+                  <div class="reports__overview-info">
+                    <p>21,190</p>
+                    <span>Net purchuse value</span>
+                  </div>
+                  <div class="reports__overview-info">
+                    <p>18,300</p>
+                    <span>
+                      Net sales value
+                    </span>
+                  </div>
+                  <div class="reports__overview-info">
+                    <p>17,432</p>
+                    <span>MoM Profit</span>
+                  </div>
+                  <div class="reports__overview-info">
+                    <p>17,432</p>
+                    <span>YoY Profit</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="best-selling-category-container">
+              <h2 class="reports__title">
+                Best selling category
+              </h2>
+
+              <table class="best-selling-category-table">
+                <thead>
+                  <tr>
+                    <td>
+                      Category
+                    </td>
+                    <td>
+                      Turn Over
+                    </td>
+                    <td>
+                      Increase By
+                    </td>
+                  </tr>
+                </thead>
+
+                <tbody>
+                  <tr>
+                    <td>Vegetable</td>
+                    <td>26,000</td>
+                    <td>3,2%</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+            <div class="profit-container">
+              <h2 class="reports__title">
+                Profit & Revenue
+              </h2>
+
+              <div class="chart-card">
+                <div class="chart-header">
+                  <h3>Profit & Revenue</h3>
+                  <div class="time-toggle">Weekly</div>
+                </div>
+                <div class="chart-body">
+                  <svg viewBox="0 0 800 300" class="chart">
+                    <!-- Y axis lines -->
+                    <g class="grid">
+                      <line x1="0" y1="50" x2="800" y2="50" />
+                      <line x1="0" y1="100" x2="800" y2="100" />
+                      <line x1="0" y1="150" x2="800" y2="150" />
+                      <line x1="0" y1="200" x2="800" y2="200" />
+                      <line x1="0" y1="250" x2="800" y2="250" />
+                    </g>
+
+                    <!-- Profit Line -->
+                    <path d="M0,180 C100,150 200,160 300,140 C400,120 500,130 600,150 C700,170 800,160 800,160"
+                      class="line profit" />
+
+                    <!-- Revenue Line -->
+                    <path d="M0,220 C100,200 200,180 300,150 C400,100 500,130 600,100 C700,140 800,120 800,120"
+                      class="line revenue" />
+                  </svg>
+                </div>
+              </div>
+            </div>
+            <div class="best-selling-product-container">
+              <h2 class="reports__title">
+                Best selling product
+              </h2>
+
+              <table class="best-selling-product-table">
+                <thead>
+                  <tr>
+                    <td>Product</td>
+                    <td>Product ID</td>
+                    <td>Category</td>
+                    <td>Remaining Quantity</td>
+                    <td>Turn Over</td>
+                    <td>Increase By</td>
+                  </tr>
+                </thead>
+
+                <tbody>
+                  <tr>
+                    <td>Tomato</td>
+                    <td>Vegetable</td>
+                    <td>253 kg</td>
+                    <td>17,000</td>
+                    <td>9,000</td>
+                    <td>2,3%</td>
+                  </tr>
+                  <tr>
+                    <td>Tomato</td>
+                    <td>Vegetable</td>
+                    <td>253 kg</td>
+                    <td>17,000</td>
+                    <td>9,000</td>
+                    <td>2,3%</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+
+        </main>
+      </div>
+    </div>
+  </body>
+
+</html>

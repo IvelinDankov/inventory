@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="stylesheet" href="style.css" />
+
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap"
+    rel="stylesheet" />
+  <!-- Login google -->
+  <meta name="google-signin-scope" content="profile email" />
+  <meta name="google-signin-client_id" content="MY_CLIENT_ID_ON_GOOGLE_DEV.apps.googleusercontent.com" />
+  <script src="https://apis.google.com/js/api.js"></script>
+  <script src="https://apis.google.com/js/platform.js" async defer></script>
+  <title>My Title</title>
+  </head>
+
+  <body>
+    <main class="product-form">
+      <h1>Add New Product</h1>
+
+      <form>
+        <div class="form-grid">
+          <div class="form-group">
+            <label for="name">Product Name</label>
+            <input type="text" id="name" placeholder="Enter product name" />
+          </div>
+
+          <div class="form-group">
+            <label for="id">Product ID</label>
+            <input type="text" id="id" placeholder="Enter product ID" />
+          </div>
+
+          <div class="form-group">
+            <label for="category">Category</label>
+            <select id="category">
+              <option>Select category</option>
+              <option>Electronics</option>
+              <option>Clothing</option>
+              <option>Food</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label for="price">Buying Price</label>
+            <input type="number" id="price" placeholder="Enter buying price" />
+          </div>
+
+          <div class="form-group">
+            <label for="quantity">Quantity</label>
+            <input type="number" id="quantity" placeholder="Enter quantity" />
+          </div>
+
+          <div class="form-group">
+            <label for="unit">Unit</label>
+            <input type="text" id="unit" placeholder="Enter unit" />
+          </div>
+
+          <div class="form-group">
+            <label for="expiry">Expiry Date</label>
+            <input type="date" id="expiry" />
+          </div>
+
+          <div class="form-group">
+            <label for="threshold">Threshold Value</label>
+            <input type="number" id="threshold" placeholder="Enter threshold value" />
+          </div>
+        </div>
+
+        <div class="upload-section">
+          <label>Upload Product Image</label>
+          <div class="upload-box">
+            <p>Drag & drop or <span>Browse</span></p>
+          </div>
+        </div>
+
+        <div class="form-actions">
+          <button type="button" class="discard">Discard</button>
+          <button type="submit" class="submit">Add Product</button>
+        </div>
+      </form>
+    </main>
+  </body>
+
+</html>

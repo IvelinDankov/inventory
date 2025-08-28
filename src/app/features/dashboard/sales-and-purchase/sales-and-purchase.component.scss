@@ -1,0 +1,18 @@
+/* Bar Chart */
+
+.chart {
+  display: flex;
+  align-items: flex-end;
+  height: 200px;
+  gap: 10px;
+}
+.bar {
+  width: 40px;
+  background-color: steelblue;
+  text-align: center;
+  color: white;
+}
+.bar span {
+  display: block;
+  margin-top: 5px;
+}

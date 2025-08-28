@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css" />
+
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap"
+      rel="stylesheet" />
+    <!-- Login google -->
+    <meta name="google-signin-scope" content="profile email" />
+    <meta name="google-signin-client_id" content="MY_CLIENT_ID_ON_GOOGLE_DEV.apps.googleusercontent.com" />
+    <script src="https://apis.google.com/js/api.js"></script>
+    <script src="https://apis.google.com/js/platform.js" async defer></script>
+    <title>My Title</title>
+  </head>
+
+  <body>
+
+    <!--  main content -->
+
+    <div class="form-order-card">
+      <h2 class="form-order-card__heading">New Order</h2>
+
+      <!-- Form Fields -->
+      <form class="form-order-card__form">
+        <label>Product Name</label>
+        <input type="text" placeholder="Enter product name">
+
+        <label>Product ID</label>
+        <input type="text" placeholder="Enter product ID">
+
+
+        <label>Category</label>
+        <select>
+          <option>Select product category</option>
+        </select>
+
+        <label>Order value</label>
+        <input type="text" placeholder="Enter order value">
+
+        <label>Quantity</label>
+        <input type="text" placeholder="Enter product quantity">
+        <label>Unit</label>
+        <input type="text" placeholder="Enter product unit">
+
+        <label>Buying Price</label>
+        <input type="text" placeholder="Enter buying price">
+
+        <label>Date of delivery</label>
+        <input type="text" placeholder="Enter supplier contact number">
+
+        <div class="notification__check">
+          <input id="notification" type="checkbox" name="" value="">
+          <label for="notification">Notify on the date of delivery</label>
+        </div>
+
+        <!-- Footer Buttons -->
+        <div class="form-footer">
+          <button type="button" class="discard">Discard</button>
+          <button type="submit" class="submit">Add Product</button>
+        </div>
+      </form>
+    </div>
+
+  </body>
+
+
+</html>

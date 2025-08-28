@@ -1,0 +1,17 @@
+{
+  "name": "Inventory",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "sass": "sass -w input.scss style.css",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "VD",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "chart.css": "^0.1.1"
+  }
+}

@@ -1,0 +1,55 @@
+.suppliers {
+  &__header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 2.5rem;
+  }
+
+  &__cta {
+    display: flex;
+    align-items: center;
+    gap: 2rem;
+  }
+
+  &__btn {
+    padding: 1rem 1.6rem;
+    cursor: pointer;
+    border-radius: 4px;
+    background-color: var(--color-white);
+    border: 1px solid var(--gray-100);
+
+    &:hover {
+      background-color: var(--gray-50);
+    }
+  }
+
+  &__btn-add-product {
+    color: var(--color-white);
+    background-color: var(--color-primary-cta);
+
+    &:hover {
+      background-color: var(--color-primary-cta);
+      opacity: 0.9;
+    }
+  }
+
+  &__table {
+    width: 100%;
+    border-collapse: collapse;
+
+    & > thead tr td {
+      padding: 0.5rem 0;
+    }
+    & > tbody tr td {
+      font-size: 1.4rem;
+      color: var(--gray-700);
+      padding: 0.5rem 0;
+      border-top: 1px solid currentColor;
+
+      &:nth-child(5) {
+        color: var(--color-total-instock);
+      }
+    }
+  }
+}

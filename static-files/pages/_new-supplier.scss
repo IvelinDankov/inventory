@@ -1,0 +1,123 @@
+.form-card {
+  background: var(--color-white);
+  border-radius: var(--border-radius);
+  padding: 2.4rem;
+  width: 35rem;
+  box-shadow: var(--shadow);
+
+  &__heading {
+    margin-bottom: 2rem;
+    font-size: 1.8rem;
+    font-weight: 600;
+    color: var(--color-heading);
+  }
+}
+
+/* Image Upload */
+.image-upload {
+  text-align: center;
+  margin-bottom: 2rem;
+
+  .image-placeholder {
+    width: 8rem;
+    height: 8rem;
+    border: 2px dashed var(--gray-200);
+    border-radius: 50%;
+    margin: 0 auto 1rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 3rem;
+    color: var(--gray-400);
+  }
+
+  p {
+    font-size: 1.4rem;
+    color: var(--color-body);
+
+    a {
+      color: var(--color-primary-cta);
+      text-decoration: none;
+    }
+  }
+}
+
+/* Form fields */
+.form-card form {
+  display: flex;
+  flex-direction: column;
+
+  label {
+    font-size: 1.4rem;
+    margin: 0.8rem 0 0.4rem;
+    color: var(--color-sub-heading);
+  }
+
+  input,
+  select {
+    padding: 1rem;
+    border: 1px solid var(--color-border);
+    border-radius: var(--border-radius);
+    font-size: 1.4rem;
+    margin-bottom: 1rem;
+    outline: none;
+
+    &:focus {
+      border-color: var(--color-primary-cta);
+    }
+  }
+}
+
+/* Type buttons */
+.type-buttons {
+  display: flex;
+  gap: 1rem;
+  margin-bottom: 2rem;
+
+  button {
+    flex: 1;
+    padding: 1rem;
+    border-radius: var(--border-radius);
+    border: 1px solid var(--color-border);
+    background: var(--gray-50);
+    cursor: pointer;
+    font-size: 1.4rem;
+    color: var(--color-sub-heading);
+
+    &.active {
+      background: var(--color-primary-cta);
+      color: var(--color-white);
+      border: none;
+    }
+
+    &.inactive {
+      background: var(--gray-50);
+      color: var(--color-sub-heading);
+    }
+  }
+}
+
+/* Footer buttons */
+.form-footer {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 1rem;
+
+  .discard {
+    background: var(--gray-50);
+    border: 1px solid var(--color-border);
+    padding: 1rem 2rem;
+    border-radius: var(--border-radius);
+    cursor: pointer;
+    color: var(--color-sub-heading);
+  }
+
+  .submit {
+    background: var(--color-primary-cta);
+    color: var(--color-white);
+    border: none;
+    padding: 1rem 2rem;
+    border-radius: var(--border-radius);
+    cursor: pointer;
+  }
+}

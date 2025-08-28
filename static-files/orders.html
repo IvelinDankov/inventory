@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en">
+
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css" />
+
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap"
+      rel="stylesheet" />
+    <!-- Login google -->
+    <meta name="google-signin-scope" content="profile email" />
+    <meta name="google-signin-client_id" content="MY_CLIENT_ID_ON_GOOGLE_DEV.apps.googleusercontent.com" />
+    <script src="https://apis.google.com/js/api.js"></script>
+    <script src="https://apis.google.com/js/platform.js" async defer></script>
+    <title>My Title</title>
+  </head>
+
+  <body>
+    <div class="container">
+      <header class="header">
+        <img class="logo" src="./images/logo.svg" alt="logo" />
+
+        <form class="search">
+          <input type="text" class="search__input" name="" value="" placeholder="Product, supplier, order..." />
+          <button class="search__button">
+            <svg class="search__icon">
+              <use xlink:href="./images/sprite.svg#icon-magnifying-glass"></use>
+            </svg>
+          </button>
+        </form>
+
+        <nav class="user-nav">
+          <div class="user-nav__icon-box">
+            <svg class="user-nav__icon">
+              <use xlink:href="images/sprite.svg#icon-bell"></use>
+            </svg>
+          </div>
+          <div class="user-nav__user">
+            <img class="user-nav__user-photo" src="images/user-photo.jpg" alt="user photo" />
+            <span class="user-nav__user-name">Pescho</span>
+          </div>
+        </nav>
+      </header>
+      <div class="content">
+        <nav class="sidebar">
+          <ul class="side-nav">
+            <li class="side-nav__item">
+              <a href="" class="side-nav__link">
+                <svg class="side-nav__icon">
+                  <use xlink:href="images/sprite.svg#icon-home"></use>
+                </svg>
+                <span>Dashboard</span>
+              </a>
+            </li>
+            <li class="side-nav__item">
+              <a href="" class="side-nav__link">
+                <svg class="side-nav__icon">
+                  <use xlink:href="images/sprite.svg#icon-list"></use>
+                </svg>
+                <span>Inventory</span>
+              </a>
+            </li>
+            <li class="side-nav__item">
+              <a href="" class="side-nav__link">
+                <svg class="side-nav__icon">
+                  <use xlink:href="images/sprite.svg#icon-bar-graph"></use>
+                </svg>
+                <span>Reports</span>
+              </a>
+            </li>
+            <li class="side-nav__item">
+              <a href="" class="side-nav__link">
+                <svg class="side-nav__icon">
+                  <use xlink:href="images/sprite.svg#icon-user"></use>
+                </svg>
+                <span>Suppliers</span>
+              </a>
+            </li>
+            <li class="side-nav__item">
+              <a href="" class="side-nav__link">
+                <svg class="side-nav__icon">
+                  <use xlink:href="images/sprite.svg#icon-archive"></use>
+                </svg>
+                <span>Orders</span>
+              </a>
+            </li>
+            <li class="side-nav__item">
+              <a href="" class="side-nav__link">
+                <svg class="side-nav__icon">
+                  <use xlink:href="images/sprite.svg#icon-text-document-inverted"></use>
+                </svg>
+                <span>Manage Stroe</span>
+              </a>
+            </li>
+          </ul>
+
+          <ul class="side-nav">
+            <li class="side-nav__item">
+              <a href="" class="side-nav__link">
+                <svg class="side-nav__icon">
+                  <use xlink:href="images/sprite.svg#icon-cog"></use>
+                </svg>
+                <span>Settings</span>
+              </a>
+            </li>
+            <li class="side-nav__item">
+              <a href="" class="side-nav__link">
+                <svg class="side-nav__icon">
+                  <use xlink:href="images/sprite.svg#icon-log-out"></use>
+                </svg>
+                <span>Log Out</span>
+              </a>
+            </li>
+          </ul>
+        </nav>
+        <main class="main">
+          <!--  main content -->
+
+          <div class="overall-orders">
+            <h2 class="overall-orders__heading">Overall Orders</h2>
+
+            <div class="overall-orders__content">
+              <div class="overall-orders__box">
+                <h5 class="overall-orders__title">Total Orders</h5>
+                <div>
+                  <p>37</p>
+                  <span>Last 7 days</span>
+
+                </div>
+
+              </div>
+              <div class="overall-orders__box">
+                <h5 class="overall-orders__title">Total Received</h5>
+                <div>
+
+                  <p>32</p>
+                  <span>Last 7 days</span>
+                </div>
+                <div>
+
+                  <p>25000</p>
+                  <span>Revenue</span>
+                </div>
+              </div>
+              <div class="overall-orders__box">
+                <h5 class="overall-orders__title">Total Returned</h5>
+                <div>
+
+                  <p>5</p>
+                  <span>Last 7 days</span>
+                </div>
+                <div>
+                  <p>2500</p>
+                  <span>Cost</span>
+                </div>
+              </div>
+              <div class="overall-orders__box">
+                <h5 class="overall-orders__title">On the way</h5>
+                <div>
+
+                  <p>12</p>
+                  <span>Ordered</span>
+                </div>
+                <div>
+
+                  <p>2345</p>
+                  <span>Cost</span>
+                </div>
+              </div>
+
+            </div>
+
+            <div class="orders">
+              <header class="orders__header">
+                <h2 class="orders__heading">Orders</h2>
+
+                <div class="orders__cta">
+                  <button class="orders__btn orders__btn-add-product">add Product</button>
+                  <button class="orders__btn orders__btn-filters">Filters</button>
+                  <button class="orders__btn suppliers__btn-filters">Download all</button>
+                </div>
+              </header>
+
+              <table class="orders__table">
+                <thead>
+                  <tr>
+                    <td>Products</td>
+                    <td>Order Value</td>
+                    <td>Quantity</td>
+                    <td>Order ID</td>
+                    <td>Expected Delivery</td>
+                    <td>Status</td>
+                  </tr>
+                </thead>
+
+                <tbody>
+                  <tr>
+                    <td>Maggi</td>
+                    <td>4306</td>
+                    <td>43 Packets</td>
+                    <td>7535</td>
+                    <td>11/12/22</td>
+                    <td>Delayed</td>
+                  </tr>
+                  <tr>
+                    <td>Bru</td>
+                    <td>2543</td>
+                    <td>22 Packets</td>
+                    <td>7235</td>
+                    <td>21/12/22</td>
+                    <td>Confirmed</td>
+                  </tr>
+
+                </tbody>
+              </table>
+            </div>
+
+        </main>
+      </div>
+    </div>
+  </body>
+
+</html>
