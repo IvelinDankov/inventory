@@ -1,7 +1,7 @@
 <nav class="sidebar">
   <ul class="side-nav">
     <li class="side-nav__item">
-      <a href="" class="side-nav__link">
+      <a routerLink="dashboard" routerLinkActive="active" class="side-nav__link">
         <svg class="side-nav__icon">
           <use xlink:href="images/sprite.svg#icon-home"></use>
         </svg>
@@ -9,7 +9,8 @@
       </a>
     </li>
     <li class="side-nav__item">
-      <a href="" class="side-nav__link">
+      <a routerLink="inventory" routerLinkActive="active" class="side-nav__link"
+        [routerLinkActiveOptions]="{ exact: true }">
         <svg class="side-nav__icon">
           <use xlink:href="images/sprite.svg#icon-list"></use>
         </svg>
@@ -17,7 +18,7 @@
       </a>
     </li>
     <li class="side-nav__item">
-      <a href="" class="side-nav__link">
+      <a routerLink="reports" class="side-nav__link">
         <svg class="side-nav__icon">
           <use xlink:href="images/sprite.svg#icon-bar-graph"></use>
         </svg>
@@ -25,7 +26,7 @@
       </a>
     </li>
     <li class="side-nav__item">
-      <a href="" class="side-nav__link">
+      <a routerLink="suppliers" class="side-nav__link">
         <svg class="side-nav__icon">
           <use xlink:href="images/sprite.svg#icon-user"></use>
         </svg>
@@ -33,7 +34,7 @@
       </a>
     </li>
     <li class="side-nav__item">
-      <a href="" class="side-nav__link">
+      <a routerLink="orders" class="side-nav__link">
         <svg class="side-nav__icon">
           <use xlink:href="images/sprite.svg#icon-archive"></use>
         </svg>
@@ -41,11 +42,11 @@
       </a>
     </li>
     <li class="side-nav__item">
-      <a href="" class="side-nav__link">
+      <a routerLink="store" class="side-nav__link">
         <svg class="side-nav__icon">
           <use xlink:href="images/sprite.svg#icon-text-document-inverted"></use>
         </svg>
-        <span>Manage Stroe</span>
+        <span>Manage Store</span>
       </a>
     </li>
   </ul>

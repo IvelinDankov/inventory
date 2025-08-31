@@ -1,36 +1,19 @@
-.top-head {
-  tr td {
-    padding: 0.8rem 0;
-  }
-
-  tr td {
-    border-top: 1px solid var(--gray-100);
-    border-bottom: 1px solid var(--gray-100);
-  }
-}
-
-.top-body {
-  tr td {
-    padding: 1rem 0;
-    border-bottom: 1px solid var(--gray-100);
-  }
-}
-
-/* Bar Chart */
-
-.chart {
+.dashboard {
   display: flex;
-  align-items: flex-end;
-  height: 200px;
-  gap: 10px;
-}
-.bar {
-  width: 40px;
-  background-color: steelblue;
-  text-align: center;
-  color: white;
-}
-.bar span {
-  display: block;
-  margin-top: 5px;
+  flex-wrap: wrap;
+  width: 100%;
+  margin-bottom: 2rem;
+
+  & > * {
+    background-color: var(--color-white);
+    border-radius: 0.3rem;
+    padding: 2rem;
+  }
+
+  & > *:nth-child(odd) {
+    flex: 1 0 60%;
+  }
+  & > *:nth-child(even) {
+    flex: 1 0 27%;
+  }
 }
